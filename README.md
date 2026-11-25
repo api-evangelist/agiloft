@@ -120,6 +120,12 @@ Published request limits.
 
 - [Agiloft Rate Limits](https://apis.io/rate-limits/agiloft/agiloft-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Agiloft Finops](https://apis.io/finops/agiloft/agiloft-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -138,18 +144,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.1** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 23.7 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 60.5 |
+| Access clarity | 68.1 |
 
-**Agent readiness 32.2** — agent-ready
+**Agent readiness 31.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -174,8 +180,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agiloft/](https://apis.io/providers/agiloft/).
 
